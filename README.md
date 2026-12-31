@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · utkarshdhardwivedi</sub></p>
 <h1>utkarshdhardwivedi</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>AI and full-stack engineer</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
@@ -22,7 +22,8 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · TypeScript · HTML</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3>
+<p>AI and full-stack engineer · Python · TypeScript · HTML</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>20 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>102 contributions · 17 active days</p></td>
 </tr>
